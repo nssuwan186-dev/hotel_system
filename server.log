@@ -1,0 +1,34 @@
+INFO:     Started server process [21934]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+Generating Universal ID Tags for all entities...
+Processing CRM Module...
+Processing Asset Module...
+Processing HR Module...
+Processing Finance Module...
+Creating Master Control Index...
+
+Operation Complete!
+Total Unique Entities Tagged: 4166
+Files saved in: erp_export_tagged
+Processing: DB-Hotel-FullSystem
+Processing: สลิปเงินเดือน_บริษัทของคุณ
+Processing: 400
+Processing: สมุดบัญชีรายรับและรายจ่ายรายวัน
+Processing: Hotel_Management_System
+Processing: สรุปจ่ายเงินเดือน 2024
+Rate limit hit, sleeping for 30s...
+Processing: ระบบจัดการโรงแรม VIPAT
+Processing: สำเนาของ Make Expense Tracker Template
+
+Processing: DB-โรงแรม-UP
+Processing: ฐานข้อมูล
+Processing: DB-โรงแรม
+Processing: ระบบจัดการโรงแรม_DB_new
+Processing: RP-โรงแรม
+INFO:     127.0.0.1:60174 - "POST /orchestrate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36286 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36286 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45778 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46212 - "GET / HTTP/1.1" 200 OK

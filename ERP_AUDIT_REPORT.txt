@@ -1,0 +1,23 @@
+==================================================
+           ERP SYSTEM DATA AUDIT REPORT           
+==================================================
+
+[M01] CUSTOMER MODULE AUDIT (Total: 2137)
+--------------------------------------------------
+-> Missing Phone Numbers: 901 records
+   Sample Tags: CUST-00013, CUST-00014, CUST-00015, CUST-00016, CUST-00018
+-> Duplicate Names found: 0 records (Needs Review)
+
+[M02] ASSET/ROOM MODULE AUDIT (Total: 344)
+--------------------------------------------------
+-> Rooms with 0 or Negative Price: 0
+-> Unknown Status Found: 343 records
+
+[M04] FINANCE MODULE AUDIT (Total: 1456)
+--------------------------------------------------
+-> Transactions with 0 Amount: 180
+-> Missing Descriptions: 0
+
+[M03] STAFF MODULE AUDIT (Total: 24)
+--------------------------------------------------
+-> Staff without Position: 3

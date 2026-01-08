@@ -1,0 +1,23 @@
+services:
+  erp-backend:
+    build: .
+    image: hotel-erp-backend:latest
+    container_name: hotel_erp_app
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      # เก็บฐานข้อมูลไว้ที่เครื่อง Host เพื่อไม่ให้ข้อมูลหาย
+      - ./hotel.db:/app/hotel.db
+      # เก็บไฟล์สำรองข้อมูล (Backup)
+      - ./backups:/app/backups
+      # เก็บไฟล์ที่ Export ออกมาเป็น CSV
+      - ./erp_export_tagged:/app/erp_export_tagged
+      # เก็บ Log
+      - ./server.log:/app/server.log
+    restart: always
+
+networks:
+  default:
+    name: erp-network
